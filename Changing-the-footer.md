@@ -1,0 +1,2 @@
+By default, the footer displays 'Stories. A WP theme for writers' and links to this repository. If you want to change it, the easiest way is to edit the _footer.php_ file in the theme.
+A way to change the footer from the wp admin may very well be included later, as the theme matures
